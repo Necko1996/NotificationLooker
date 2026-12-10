@@ -3,9 +3,9 @@ using NotificationLooker.Settings;
 
 namespace NotificationLooker.Systems
 {
-    internal class MainPanelUISettingsWriter : IWriter<Setting>
+    internal class MainPanelUISettingsWriter : IWriter<NotificationLookerSetting>
     {
-        public void Write(IJsonWriter writer, Setting value)
+        public void Write(IJsonWriter writer, NotificationLookerSetting value)
         {
             writer.TypeBegin("mainPanelUISettings");
 

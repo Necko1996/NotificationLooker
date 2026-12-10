@@ -14,10 +14,10 @@ namespace NotificationLooker.Systems
 
         private NotificationCountSystem m_notificationCountSystem;
 
-        private Setting m_Settings;
+        private NotificationLookerSetting m_Settings;
 
         // C# to UI bindings for main panel.
-        private ValueBinding<Setting> _bindingMainPanelUISettings = new ValueBinding<Setting>(
+        private ValueBinding<NotificationLookerSetting> _bindingMainPanelUISettings = new ValueBinding<NotificationLookerSetting>(
                 UIEventName.GroupName,
                 UIEventName.MainPanelUISettings,
                 Mod.m_Setting,

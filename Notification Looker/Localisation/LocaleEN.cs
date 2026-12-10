@@ -5,15 +5,15 @@ using Game.Modding;
 using Game.Settings;
 using Game.UI;
 using Game.UI.Widgets;
-using Setting = NotificationLooker.Settings.Setting;
+using NotificationLookerSetting = NotificationLooker.Settings.NotificationLookerSetting;
 
 namespace NotificationLooker.Localisation
 {
     public class LocaleEN : IDictionarySource
     {
-        private readonly Setting m_Setting;
+        private readonly NotificationLookerSetting m_Setting;
 
-        public LocaleEN(Setting setting)
+        public LocaleEN(NotificationLookerSetting setting)
         {
             m_Setting = setting;
         }
@@ -23,9 +23,9 @@ namespace NotificationLooker.Localisation
             return new Dictionary<string, string>
             {
                 { m_Setting.GetSettingsLocaleID(), "NotificationLooker" },
-                { m_Setting.GetOptionTabLocaleID(Setting.kSection), "Notifications1" },
+                { m_Setting.GetOptionTabLocaleID(NotificationLookerSetting.kSection), "Notifications1" },
 
-                { m_Setting.GetOptionGroupLocaleID(Setting.kButtonGroup), "Notifications2" },
+                { m_Setting.GetOptionGroupLocaleID(NotificationLookerSetting.kButtonGroup), "Notifications2" },
             };
         }
 

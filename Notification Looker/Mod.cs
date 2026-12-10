@@ -18,7 +18,7 @@ namespace NotificationLooker
         public static string InformationalVersion => Assembly.GetExecutingAssembly().GetCustomAttribute<AssemblyInformationalVersionAttribute>().InformationalVersion;
 
         public static ILog log = LogManager.GetLogger($"{nameof(NotificationLooker)}.{nameof(Mod)}").SetShowsErrorsInUI(false);
-        public static Setting m_Setting { get; private set; }
+        public static NotificationLookerSetting m_Setting { get; private set; }
 
         public void OnLoad(UpdateSystem updateSystem)
         {
@@ -31,7 +31,7 @@ namespace NotificationLooker
 
             log.Info(Name + ' ' + Version + ' ' + InformationalVersion);
 
-            m_Setting = new Setting(this);
+            m_Setting = new NotificationLookerSetting(this);
             //m_Setting.RegisterInOptionsUI();
 
             // Load Localisations
@@ -43,7 +43,7 @@ namespace NotificationLooker
                 GameManager.instance.localizationManager.AddSource(key, localisation[key]);
             }
 
-            AssetDatabase.global.LoadSettings(nameof(NotificationLooker), m_Setting, new Setting(this));
+            AssetDatabase.global.LoadSettings(nameof(NotificationLooker), m_Setting, new NotificationLookerSetting(this));
 
             // Register custom update systems for UI
             updateSystem.UpdateAt<NotificationCountSystem>(SystemUpdatePhase.GameSimulation);

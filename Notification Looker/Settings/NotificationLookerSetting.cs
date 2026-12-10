@@ -7,7 +7,7 @@ namespace NotificationLooker.Settings
     [FileLocation("ModsSettings/NotificationLooker/NotificationLooker")]
     [SettingsUIGroupOrder(kButtonGroup)]
     [SettingsUIShowGroupName(kButtonGroup)]
-    public class Setting : ModSetting
+    public class NotificationLookerSetting : ModSetting
     {
         public const string kSection = "Main";
 
@@ -28,7 +28,7 @@ namespace NotificationLooker.Settings
         [SettingsUIHidden]
         public float MainButtonY { get; set; } = 0f;
 
-        public Setting(IMod mod) : base(mod)
+        public NotificationLookerSetting(IMod mod) : base(mod)
         {
 
         }

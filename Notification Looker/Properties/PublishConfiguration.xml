@@ -44,7 +44,7 @@ Support provided to on [Cities: Skylines Modding > Notification Looker](https://
 	<!--Link to the forum post where the mod can be discussed-->
 	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/notification-looker.1930656/" />
 	<!--Version of the mod-->
-	<ModVersion Value="1.2.4" />
+	<ModVersion Value="1.2.5" />
 	<!--Recommended version of the base game to use the mod-->
 	<GameVersion Value="1.7.*" />
 	<!--Dependency for the mod, can be set multiple times-->
@@ -54,10 +54,10 @@ Support provided to on [Cities: Skylines Modding > Notification Looker](https://
 	
 	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
 	<ChangeLog>
-## v1.2.4
+## v1.2.5
 
-- Recompile for v1.7.*
-	
+- Fixed issue with mod settings (Mitigating vanilla issue with mod settings, upon changing any setting, it now saves instantly to mod settings file)
+
 	</ChangeLog>
 	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme"-->
 	<ExternalLink Type="github" Url="https://github.com/Necko1996/NotificationLooker" />
